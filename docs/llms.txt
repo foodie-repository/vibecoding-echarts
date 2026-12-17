@@ -1,0 +1,34 @@
+# 바이브코딩 ECharts
+
+> Apache ECharts 6으로 사용자의 자료(CSV, 엑셀)를 한국어 차트 HTML 파일로 만드는 방법을 모은 사이트다. 공식 예제 329개와 자체 예제 2개를 한국어로 찾고, AI 코딩 도구에 줄 요청문과 에이전트 스킬로 차트를 만들고 점검한다.
+
+사용자는 AI 코딩 도구는 쓸 줄 알지만 데이터 시각화는 처음일 수 있다. 사용자 자료는 사용자 컴퓨터 안에서만 다루고, 결과가 달라지는 처리(집계 방법, 빈 값 처리, 단위 변환, 날짜 기준)는 계산 전에 사용자에게 묻는다. 사이트의 화면은 자바스크립트로 그려지므로 아래의 Markdown 파일을 읽는다. 아래 파일은 스킬 vibecoding-echarts의 지침과 참조 파일이며, 스킬 폴더 전체는 저장소의 skills/vibecoding-echarts/에 있다.
+
+## 차트 만들기
+
+- [스킬 안내](https://foodie-repository.github.io/vibecoding-echarts/skills/vibecoding-echarts/SKILL.md): 차트 만들기, 차트 고르기, 표현 수정, 다음 자료로 다시 만들기, 결과 점검, 분석, 결론 검토, 한국 시도 지도의 흐름
+- [만들 때 지키는 규칙](https://foodie-repository.github.io/vibecoding-echarts/skills/vibecoding-echarts/references/build-rules.md): 사이트 요청문과 같은 공통 규칙, 만든 HTML에 남기는 만든 기준 주석의 형식
+- [한국어 기본 설정](https://foodie-repository.github.io/vibecoding-echarts/korean/README.md): 한국어 숫자·날짜 형식과 테마를 맞추는 echarts-ko.js의 사용법
+
+## 차트 고르기
+
+- [핵심 차트 37종](https://foodie-repository.github.io/vibecoding-echarts/skills/vibecoding-echarts/references/charts.md): 차트마다 답하는 질문, 주의할 점과 대안, 데이터 모양, 결과 확인 기준
+- [예제 331개 목록](https://foodie-repository.github.io/vibecoding-echarts/skills/vibecoding-echarts/references/examples.md): 예제마다 언제 쓰는지, 준비물, 원본 코드 주소
+
+## 고치기와 점검
+
+- [꾸미기 표현 사전](https://foodie-repository.github.io/vibecoding-echarts/skills/vibecoding-echarts/references/customizations.md): 사용자 표현과 바꿀 ECharts 설정 위치, 추천 색 조합
+- [결과 점검 기준](https://foodie-repository.github.io/vibecoding-echarts/skills/vibecoding-echarts/references/checks.md): 원자료 합계, 빈 값과 0, 값 축의 시작점, 단위와 기간을 확인하는 기준
+
+## 분석
+
+- [분석과 결론 검토](https://foodie-repository.github.io/vibecoding-echarts/skills/vibecoding-echarts/references/analysis.md): 질문을 구체화해 요약표와 해석을 쓰는 흐름, 결론 문장을 표와 대조하는 방법
+
+## 강의 자료
+
+- [강의 자료 안내](https://foodie-repository.github.io/vibecoding-echarts/lessons/README.md): 입문 순서 14종의 실습 자료와 단계별 요청문, AI와 함께 하는 분석 실습
+
+## Optional
+
+- [한국 시도 지도](https://foodie-repository.github.io/vibecoding-echarts/skills/vibecoding-echarts/references/korea-map.md): 17개 시도와 16개 시도 지도의 시점 고르기, 지역 연결, 출처 문구
+- [GitHub 저장소](https://github.com/foodie-repository/vibecoding-echarts): 스킬, 강의 자료, 한국어 기본 설정, 예제 색인의 원본 파일

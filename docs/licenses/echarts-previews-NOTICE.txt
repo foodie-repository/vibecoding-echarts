@@ -1,0 +1,9 @@
+Vibecoding ECharts (바이브코딩 ECharts) — official example preview attribution
+
+The catalog preview images are unmodified files from the Apache ECharts examples website.
+Source project: Apache ECharts Examples, https://github.com/apache/echarts-examples
+Gallery: https://echarts.apache.org/examples/en/index.html
+Project license: Apache License 2.0; see echarts-examples-LICENSE.txt in this directory.
+Images were retrieved on 2026-10-29. The original URL and SHA-256 of each image were recorded when the images were retrieved.
+
+Korean display names and short usage descriptions are editorial additions by Vibecoding ECharts. They are not official Apache translations. Preview images illustrate the official examples, not the user's uploaded data. Static previews do not reproduce interactive or animated behavior; open the official example to explore it.

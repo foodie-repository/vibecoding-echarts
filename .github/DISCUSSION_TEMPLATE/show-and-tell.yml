@@ -1,0 +1,35 @@
+title: "[만들어 봤어요] "
+body:
+  - type: "markdown"
+    attributes:
+      value: "바이브코딩 ECharts의 요청문이나 스킬로 만든 차트를 나눠 주세요. 개인정보나 회사 내부 자료가 담긴 원자료와 그림은 올리지 말고, 공개해도 되는 자료나 가상 자료로 만든 결과만 올립니다."
+  - type: "input"
+    id: "example-id"
+    attributes:
+      label: "사용한 예제 ID"
+      description: "요청문을 썼다면 차트 페이지 주소에서 #/chart/ 뒤에 있는 ID를 적습니다. 스킬로 만들었다면 비워 두어도 됩니다."
+      placeholder: "line-simple"
+    validations:
+      required: false
+  - type: "textarea"
+    id: "prompt"
+    attributes:
+      label: "사용한 요청문 또는 스킬"
+      description: "붙여 넣은 요청문을 그대로 옮기거나, 스킬(vibecoding-echarts)에 보낸 요청을 적습니다. 바꾼 부분이 있으면 함께 적습니다."
+      render: "text"
+    validations:
+      required: true
+  - type: "textarea"
+    id: "result"
+    attributes:
+      label: "결과 그림"
+      description: "만든 차트의 PNG 파일을 이 칸에 끌어다 놓습니다."
+    validations:
+      required: true
+  - type: "input"
+    id: "data-source"
+    attributes:
+      label: "자료 출처"
+      description: "공공데이터라면 자료 이름과 주소를, 직접 만든 가상 자료라면 ‘가상 자료’라고 적습니다."
+    validations:
+      required: true

@@ -1,0 +1,439 @@
+# 예제 331개 목록
+
+Apache ECharts 공식 예제와 바이브코딩 ECharts의 자체 예제(ID가 vc-로 시작)다. 목적별로 나누고, 줄마다 ID, 원본 파일, 한글 이름, 언제 쓰는지, 단계, 수준, 준비물을 적었다. 준비물을 구하는 방법은 맨 끝의 준비물 안내에 번호로 모았다.
+
+- 원본 코드 주소: https://raw.githubusercontent.com/apache/echarts-examples/88ca004030e999073a15303e5fe32462b8fefae2/public/examples/ts/{파일}
+- 공식 예제 화면: https://echarts.apache.org/examples/en/editor.html?c={ID}
+- 자체 예제는 원본 코드가 없다. 사이트의 차트 페이지에서 요청문을 본다: https://foodie-repository.github.io/vibecoding-echarts/#/chart/{ID}
+
+## 크기 비교 (65개)
+
+- bar-simple (원본 bar-simple.ts) 기본 세로 막대: 상품·지역처럼 구분된 항목들의 크기를 비교할 때 사용합니다. [핵심 · 기본] 준비물 없음
+- bar-tick-align (원본 bar-tick-align.ts) 눈금에 맞춘 막대: 범주 이름과 막대 위치를 정확히 맞추는 축 설정을 참고할 때 사용합니다. [변형 · 기본] 준비물 없음
+- bar-background (원본 bar-background.ts) 배경이 있는 막대: 막대 뒤의 배경으로 비교할 범위나 채워진 정도를 보여줄 때 참고합니다. [변형 · 기본] 준비물 없음
+- bar-data-color (원본 bar-data-color.ts) 특정 막대만 강조하기: 주목할 항목 하나를 다른 색으로 표시할 때 사용합니다. [변형 · 기본] 준비물 없음
+- bar-negative2 (원본 bar-negative2.ts) 양수·음수 막대 비교: 증가와 감소, 이익과 손실을 기준선 양쪽으로 비교할 때 사용합니다. [핵심 · 중급] 준비물 없음
+- bar-polar-label-radial (원본 bar-polar-label-radial.ts) 극좌표 막대의 방사형 라벨: 원형 막대에서 항목 이름을 반지름 방향으로 읽기 쉽게 놓을 때 참고합니다. [변형 · 중급] 준비물 없음
+- bar-polar-label-tangential (원본 bar-polar-label-tangential.ts) 극좌표 막대의 접선형 라벨: 원형 막대의 둘레 방향에 맞춰 라벨을 배치하고 싶을 때 참고합니다. [변형 · 중급] 준비물 없음
+- bar-y-category (원본 bar-y-category.ts) 가로 막대 — 인구 비교: 이름이 긴 항목이나 여러 집단의 수치를 가로로 비교할 때 사용합니다. [핵심 · 기본] 준비물 없음
+- polar-endAngle (원본 polar-endAngle.ts) 표시 각도를 정한 극좌표 막대: 원을 전부 쓰지 않고 정해진 각도 안에 막대를 배치할 때 참고합니다. [변형 · 중급] 준비물 없음
+- bar-breaks-simple (원본 bar-breaks-simple.ts) 축 일부를 생략한 막대: 매우 큰 값 때문에 작은 값이 보이지 않을 때 쓰되, 축 생략을 분명히 표시합니다. [변형 · 중급] 준비물 없음
+- bar-gradient (원본 bar-gradient.ts) 클릭 가능한 그라데이션 막대: 막대를 눌러 선택하거나 특정 항목을 강조하는 화면에 활용합니다. [변형 · 중급] 준비물 없음
+- bar-label-rotation (원본 bar-label-rotation.ts) 회전한 막대 라벨: 긴 항목 이름이 겹칠 때 라벨의 각도와 배치를 조정하는 방법을 봅니다. [변형 · 중급] 준비물 없음
+- bar-stack (원본 bar-stack.ts) 누적 세로 막대: 항목별 총량과 그 안의 구성 수치를 함께 비교할 때 사용합니다. [변형 · 중급] 준비물 없음
+- bar-stack-borderRadius (원본 bar-stack-borderRadius.ts) 모서리가 둥근 누적 막대: 누적 구조를 유지하면서 막대 모양을 다듬고 싶을 때 참고합니다. [변형 · 중급] 준비물 없음
+- bar-stack-normalization-and-variation (원본 bar-stack-normalization-and-variation.ts) 구성 비율과 변화 비교: 집단별 비중 차이와 변화량을 함께 살펴보고 싶을 때 참고합니다. [변형 · 중급] 준비물 없음
+- bar-brush (원본 bar-brush.ts) 영역 선택으로 살펴보는 막대: 여러 막대를 드래그로 선택하고 선택 범위의 값을 확인할 때 사용합니다. [변형 · 중급] 준비물 없음
+- bar-negative (원본 bar-negative.ts) 기준선 양쪽의 막대: 양수와 음수를 한 화면에 놓고 방향과 크기를 비교할 때 사용합니다. [변형 · 중급] 준비물 없음
+- bar1 (원본 bar1.ts) 묶은 막대 — 강수와 증발: 각 항목에서 두 수치를 나란히 놓고 차이를 비교할 때 사용합니다. [변형 · 중급] 준비물 없음
+- mix-line-bar (원본 mix-line-bar.ts) 막대와 선을 함께 보기: 규모는 막대로, 변화 흐름은 선으로 함께 보여줄 때 사용합니다. [변형 · 중급] 준비물 없음
+- mix-zoom-on-value (원본 mix-zoom-on-value.ts) 수치 범위를 확대하는 혼합 차트: 관심 있는 값의 범위를 좁혀 여러 표현을 자세히 볼 때 참고합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 1)
+- multiple-y-axis (원본 multiple-y-axis.ts) 세로축이 여러 개인 차트: 단위가 다른 수치를 함께 보되 각 축과 단위를 분명히 구별할 때 사용합니다. [변형 · 중급] 준비물 없음
+- bar-animation-delay (원본 bar-animation-delay.ts) 차례로 나타나는 막대: 항목별 등장 순서로 비교 과정을 설명하는 시연에 참고합니다. [변형 · 중급] 준비물 없음
+- bar-drilldown (원본 bar-drilldown.ts) 클릭해 상세로 들어가는 막대: 상위 항목을 선택하면 세부 항목의 수치를 보여주는 탐색에 활용합니다. [변형 · 중급] 준비물 없음
+- bar-large (원본 bar-large.ts) 대규모 막대 차트: 아주 많은 항목을 렌더링하고 성능을 확인할 때 참고합니다. [변형 · 중급] 준비물 없음
+- bar-multi-drilldown (원본 bar-multi-drilldown.ts) 여러 단계로 들어가는 막대: 전체·분류·세부 항목을 차례로 탐색하는 화면에 활용합니다. [변형 · 심화] 준비물 없음
+- bar-rich-text (원본 bar-rich-text.ts) 아이콘과 설명을 붙인 막대: 날씨 같은 항목을 그림·숫자·문자 라벨로 함께 설명할 때 참고합니다. [변형 · 심화] 준비물: 이미지 자산(준비물 2), 이미지 자산(준비물 3), 이미지 자산(준비물 4)
+- dynamic-data (원본 dynamic-data.ts) 실시간으로 바뀌는 막대: 새로운 관측값이 들어올 때 막대와 보조 수치를 갱신하는 화면에 활용합니다. [변형 · 심화] 준비물 없음
+- mix-timeline-finance (원본 mix-timeline-finance.js) 시간을 선택하는 지표 비교: 여러 연도의 지표를 선택하거나 재생하며 비교할 때 참고합니다. [변형 · 심화] 준비물 없음
+- watermark (원본 watermark.ts) 워터마크가 있는 차트: 차트 배경에 출처나 소유 표시를 반복해서 넣고 싶을 때 참고합니다. [변형 · 심화] 준비물 없음
+- bar-polar-real-estate (원본 bar-polar-real-estate.ts) 극좌표 막대 차트: 항목별 수치를 원형 좌표 안에 배치하는 표현을 살펴볼 때 사용합니다. [변형 · 심화] 준비물 없음
+- bar-polar-stack (원본 bar-polar-stack.ts) 각도 방향으로 쌓은 극좌표 막대: 원형 좌표에서 여러 항목의 구성을 누적해 보여줄 때 참고합니다. [변형 · 심화] 준비물 없음
+- bar-polar-stack-radial (원본 bar-polar-stack-radial.ts) 반지름 방향 누적 막대: 원 중심에서 바깥쪽으로 구성 수치를 쌓는 표현을 참고합니다. [변형 · 심화] 준비물 없음
+- polar-roundCap (원본 polar-roundCap.ts) 끝이 둥근 원형 막대: 원형 진행량이나 비교 수치를 둥근 끝 모양으로 표현할 때 참고합니다. [변형 · 심화] 준비물 없음
+- bar-breaks-brush (원본 bar-breaks-brush.ts) 축 생략 구간을 조절하는 막대: 값 차이가 큰 자료에서 생략할 축 구간을 직접 선택할 때 참고합니다. [변형 · 심화] 준비물 없음
+- data-transform-sort-bar (원본 data-transform-sort-bar.ts) 데이터를 정렬한 막대: 원자료의 항목과 값을 함께 정렬해 순위를 비교할 때 사용합니다. [핵심 · 기본] 준비물 없음
+- dataset-encode0 (원본 dataset-encode0.ts) 표의 열을 차트에 연결하기: 표의 어떤 열을 축·값·범례로 쓸지 지정하는 방법을 익힐 때 참고합니다. [변형 · 기본] 준비물 없음
+- dataset-series-layout-by (원본 dataset-series-layout-by.ts) 행·열 방향을 바꿔 그리기: 가로로 넓은 표에서 행과 열 중 어느 쪽을 계열로 삼을지 정할 때 참고합니다. [변형 · 중급] 준비물 없음
+- dataset-simple0 (원본 dataset-simple0.ts) 공통 데이터 표로 그린 막대: 하나의 표에서 여러 막대 계열을 만드는 기본 구조를 익힐 때 사용합니다. [핵심 · 기본] 준비물 없음
+- dataset-simple1 (원본 dataset-simple1.ts) 객체 목록으로 그린 막대: 이름이 붙은 속성을 가진 데이터 목록을 차트로 연결할 때 참고합니다. [변형 · 중급] 준비물 없음
+- matrix-mini-bar-geo (원본 matrix-mini-bar-geo.ts) 표 안의 작은 막대와 지도: 여러 지표의 크기와 지역 정보를 같은 격자에서 비교할 때 참고합니다. [참고 · 심화] 준비물: 지도 자산(준비물 5)
+- radar (원본 radar.ts) 기본 레이더 차트: 같은 척도의 여러 평가 항목을 한 대상의 특성으로 요약할 때 사용합니다. [핵심 · 중급] 준비물 없음
+- radar-aqi (원본 radar-aqi.ts) 대기질 지표 레이더: 여러 환경 지표의 상대적인 수준을 함께 비교할 때 참고합니다. [변형 · 기본] 준비물 없음
+- radar-custom (원본 radar-custom.ts) 스타일을 조정한 레이더: 축·라벨·영역 스타일을 바꿔 다항목 평가를 표현할 때 참고합니다. [변형 · 중급] 준비물 없음
+- radar2 (원본 radar2.ts) 여러 집단의 레이더 비교: 같은 항목으로 평가한 집단들의 강점과 약점을 비교할 때 사용합니다. [변형 · 중급] 준비물 없음
+- radar-multiple (원본 radar-multiple.ts) 여러 레이더를 나란히 보기: 대상별 프로필을 작은 레이더 차트로 나눠 비교할 때 사용합니다. [변형 · 중급] 준비물 없음
+- gauge (원본 gauge.ts) 기본 게이지: 현재 값이 정해진 범위에서 어느 위치인지 한눈에 보여줍니다. [변형 · 기본] 준비물 없음
+- gauge-simple (원본 gauge-simple.ts) 간단한 게이지: 하나의 핵심 수치를 계기판 형태로 간결하게 표시합니다. [핵심 · 기본] 준비물 없음
+- gauge-speed (원본 gauge-speed.ts) 속도계 게이지: 속도처럼 현재 수준을 바늘과 눈금으로 빠르게 읽어야 할 때 사용합니다. [변형 · 중급] 준비물 없음
+- gauge-progress (원본 gauge-progress.ts) 진행률 게이지: 목표 대비 얼마나 진행했는지 원형 진행량으로 보여줍니다. [변형 · 중급] 준비물 없음
+- gauge-stage (원본 gauge-stage.ts) 상태 구간이 있는 속도계: 현재 값이 정상·주의 같은 어느 구간에 속하는지 표시합니다. [변형 · 중급] 준비물 없음
+- gauge-grade (원본 gauge-grade.ts) 등급을 표시한 게이지: 점수나 상태를 구간별 등급으로 안내할 때 참고합니다. [변형 · 중급] 준비물 없음
+- gauge-multi-title (원본 gauge-multi-title.ts) 여러 설명을 넣은 게이지: 현재 수치와 함께 이름·단위·보조 설명을 배치할 때 참고합니다. [변형 · 중급] 준비물 없음
+- gauge-temperature (원본 gauge-temperature.ts) 온도 게이지: 온도처럼 일정 범위에서 변하는 측정값을 표시합니다. [변형 · 중급] 준비물 없음
+- gauge-ring (원본 gauge-ring.ts) 고리형 게이지: 여러 진행 수치를 원형 고리로 표현할 때 참고합니다. [변형 · 중급] 준비물 없음
+- gauge-barometer (원본 gauge-barometer.ts) 기압계 게이지: 측정 범위와 현재 수준을 계기판처럼 읽게 할 때 참고합니다. [변형 · 심화] 준비물 없음
+- gauge-clock (원본 gauge-clock.ts) 시계형 게이지: 게이지의 바늘과 눈금으로 시간을 표현하는 방법을 참고합니다. [변형 · 심화] 준비물 없음
+- gauge-car (원본 gauge-car.ts) 차량 계기판 게이지: 여러 상태 수치를 차량 계기판처럼 구성하고 싶을 때 참고합니다. [변형 · 심화] 준비물 없음
+- pictorialBar-bar-transition (원본 pictorialBar-bar-transition.ts) 그림 막대와 일반 막대의 전환: 같은 수치를 아이콘과 막대 사이에서 전환해 보여줄 때 참고합니다. [변형 · 중급] 준비물 없음
+- pictorialBar-body-fill (원본 pictorialBar-body-fill.ts) 도형을 채우는 비율 표시: 사람이나 물체의 실루엣을 채워 비율을 직관적으로 보여줍니다. [변형 · 중급] 준비물 없음
+- pictorialBar-dotted (원본 pictorialBar-dotted.ts) 점으로 채운 그림 막대: 반복되는 작은 기호의 개수나 길이로 수치를 비교합니다. [변형 · 중급] 준비물 없음
+- pictorialBar-forest (원본 pictorialBar-forest.ts) 나무 그림으로 비교하는 막대: 숲이나 자원처럼 주제에 맞는 그림으로 규모를 표현합니다. [변형 · 중급] 준비물: 이미지 자산(준비물 6)
+- pictorialBar-hill (원본 pictorialBar-hill.ts) 산 모양으로 표현한 크기: 항목별 높이나 규모를 산 모양의 기호로 보여줄 때 참고합니다. [변형 · 중급] 준비물: 이미지 자산(준비물 7), 이미지 자산(준비물 8)
+- pictorialBar-spirit (원본 pictorialBar-spirit.ts) 캐릭터로 표현한 그림 막대: 주제에 맞는 캐릭터 기호를 반복해 수치를 전달할 때 참고합니다. [변형 · 중급] 준비물 없음
+- pictorialBar-vehicle (원본 pictorialBar-vehicle.ts) 차량 그림 막대: 차량 종류별 수치처럼 대상의 모양을 함께 보여줄 때 사용합니다. [변형 · 중급] 준비물 없음
+- pictorialBar-velocity (원본 pictorialBar-velocity.ts) 속도를 그림으로 비교하기: 이동체의 기호와 수치를 함께 배치해 차이를 설명할 때 참고합니다. [변형 · 중급] 준비물 없음
+
+## 시간의 변화 (57개)
+
+- line-simple (원본 line-simple.ts) 기본 선 차트: 날짜에 따른 매출·방문 수의 증가와 감소를 볼 때 사용합니다. [핵심 · 기본] 준비물 없음
+- line-smooth (원본 line-smooth.ts) 부드러운 선 차트: 변화의 흐름을 부드럽게 표현할 때 쓰되, 곡선을 실제 중간 관측값으로 해석하지 않도록 합니다. [변형 · 기본] 준비물 없음
+- area-basic (원본 area-basic.ts) 기본 영역 차트: 시간에 따른 변화와 수치의 규모를 채워진 면적으로 함께 보여줄 때 사용합니다. [핵심 · 기본] 준비물 없음
+- line-stack (원본 line-stack.ts) 누적 선 차트: 항목별 값을 누적해 전체 수준이 어떻게 변하는지 살펴볼 때 사용합니다. [변형 · 기본] 준비물 없음
+- area-stack (원본 area-stack.ts) 누적 영역 차트: 시간에 따른 전체 규모와 구성 항목의 변화를 함께 볼 때 사용합니다. [핵심 · 중급] 준비물 없음
+- area-stack-gradient (원본 area-stack-gradient.ts) 그라데이션 누적 영역: 여러 항목이 쌓이는 영역을 색의 농담으로 구분하고 싶을 때 참고합니다. [변형 · 중급] 준비물 없음
+- bump-chart (원본 bump-chart.ts) 순위 변화 차트: 여러 항목의 순위가 기간별로 어떻게 바뀌는지 비교할 때 사용합니다. [핵심 · 중급] 준비물 없음
+- line-marker (원본 line-marker.ts) 주요 값을 표시한 기온 추이: 최고·최저값이나 평균 같은 기준을 시계열 위에 강조할 때 참고합니다. [변형 · 중급] 준비물 없음
+- area-pieces (원본 area-pieces.ts) 구간별 색상 영역 차트: 특정 구간을 다른 색으로 표시해 시기별 차이를 강조할 때 사용합니다. [변형 · 중급] 준비물 없음
+- data-transform-filter (원본 data-transform-filter.ts) 조건으로 거른 선 차트: 전체 자료에서 특정 항목이나 기간만 골라 추이를 비교할 때 참고합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 9)
+- line-gradient (원본 line-gradient.ts) 색이 변하는 선 차트: 값의 크기나 위치에 따라 선의 색을 달리하고 싶을 때 참고합니다. [변형 · 중급] 준비물 없음
+- line-sections (원본 line-sections.ts) 시간대별 전력 사용량: 하루 안의 사용량과 주요 시간 구간을 함께 설명할 때 사용합니다. [변형 · 중급] 준비물 없음
+- area-simple (원본 area-simple.ts) 대규모 영역 차트: 관측점이 많은 시계열에서 관심 기간을 확대해 살펴볼 때 사용합니다. [핵심 · 중급] 준비물 없음
+- confidence-band (원본 confidence-band.ts) 신뢰 구간을 표시한 선 차트: 추정값과 그 불확실성 범위를 함께 전달할 때 사용합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 10)
+- grid-multiple (원본 grid-multiple.ts) 여러 패널의 추이 비교: 강수량과 증발량처럼 서로 다른 수치를 별도 패널에서 비교할 때 참고합니다. [변형 · 중급] 준비물 없음
+- line-aqi (원본 line-aqi.ts) 대기질 지수 추이: 시간에 따라 바뀌는 수치와 상태 구간을 함께 살펴볼 때 사용합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 11)
+- multiple-x-axis (원본 multiple-x-axis.ts) 가로축이 여러 개인 선 차트: 서로 다른 기간의 관측값을 축을 구분해 비교할 때 참고합니다. [변형 · 중급] 준비물 없음
+- area-rainfall (원본 area-rainfall.ts) 강수량 영역 차트: 시간에 따른 강수나 유입량의 규모를 면적으로 보여줄 때 사용합니다. [변형 · 중급] 준비물 없음
+- area-time-axis (원본 area-time-axis.ts) 시간축 영역 차트: 간격이 일정하지 않은 날짜·시각 자료를 실제 시간축에 놓을 때 사용합니다. [변형 · 중급] 준비물 없음
+- dynamic-data2 (원본 dynamic-data2.ts) 실시간 시간축 선 차트: 새 관측값이 계속 들어오는 센서·모니터링 화면을 만들 때 참고합니다. [변형 · 중급] 준비물 없음
+- line-function (원본 line-function.ts) 함수 그래프: 입력값에 따라 함수의 결과가 어떻게 달라지는지 설명할 때 사용합니다. [변형 · 중급] 준비물 없음
+- line-race (원본 line-race.ts) 움직이는 추이 비교: 여러 시계열이 시간에 따라 그려지는 과정을 보여줄 때 사용합니다. [핵심 · 중급] 준비물: 외부 데이터 파일(준비물 9)
+- line-markline (원본 line-markline.ts) 기준선이 있는 선 차트: 목표치나 기준값에 비해 실적이 어느 수준인지 보여줄 때 사용합니다. [변형 · 심화] 준비물 없음
+- line-style (원본 line-style.ts) 선과 점의 스타일 비교: 선의 굵기·종류와 점 모양으로 여러 수치를 구별할 때 참고합니다. [변형 · 심화] 준비물 없음
+- line-in-cartesian-coordinate-system (원본 line-in-cartesian-coordinate-system.ts) 좌표평면의 선 그래프: 두 수치의 좌표를 연결해 경로나 함수의 형태를 보여줄 때 사용합니다. [변형 · 심화] 준비물 없음
+- line-log (원본 line-log.ts) 로그 축 선 차트: 수치의 자릿수 차이가 클 때 배율 기준으로 변화를 비교합니다. [변형 · 심화] 준비물 없음
+- line-step (원본 line-step.ts) 계단형 선 차트: 요금이나 설정값처럼 일정하다가 한 번에 바뀌는 값을 표현할 때 사용합니다. [핵심 · 중급] 준비물 없음
+- line-easing (원본 line-easing.ts) 선 애니메이션 속도 비교: 차트가 나타나는 움직임의 가속·감속 효과를 비교할 때 참고합니다. [변형 · 심화] 준비물 없음
+- line-fisheye-lens (원본 line-fisheye-lens.ts) 일부 구간을 넓혀 보는 선 차트: 전체 흐름을 유지하면서 밀집된 부분을 자세히 살펴보고 싶을 때 참고합니다. [변형 · 심화] 준비물 없음
+- line-y-category (원본 line-y-category.ts) 세로 범주축 선 차트: 범주를 세로로 배치해 수치의 연결 형태를 보여주고 싶을 때 참고합니다. [변형 · 심화] 준비물 없음
+- line-graphic (원본 line-graphic.ts) 설명 요소를 더한 선 차트: 차트 안에 별도의 글자·도형·설명을 배치할 때 참고합니다. [변형 · 심화] 준비물 없음
+- line-pen (원본 line-pen.ts) 클릭으로 점을 추가하는 차트: 사용자가 직접 점을 찍으며 그래프를 만드는 학습 도구에 활용합니다. [변형 · 심화] 준비물 없음
+- line-polar (원본 line-polar.ts) 극좌표 선 그래프: 각도와 반지름으로 주기적 형태나 궤적을 표현할 때 참고합니다. [변형 · 심화] 준비물 없음
+- line-polar2 (원본 line-polar2.ts) 두 값 축의 극좌표 선 그래프: 직교좌표와 다른 방식으로 반복 패턴을 보여주고 싶을 때 비교합니다. [변형 · 심화] 준비물 없음
+- line-tooltip-touch (원본 line-tooltip-touch.ts) 터치로 탐색하는 선 차트: 휴대전화에서 툴팁을 읽고 관심 구간을 확대하는 화면에 활용합니다. [변형 · 심화] 준비물 없음
+- line-draggable (원본 line-draggable.ts) 점을 끌어 바꾸는 선 차트: 관측점의 위치를 직접 움직이며 결과 변화를 체험하게 할 때 사용합니다. [변형 · 심화] 준비물 없음
+- intraday-breaks-1 (원본 intraday-breaks-1.ts) 빈 시간대를 줄인 장중 차트: 거래가 없는 시간대를 생략하고 장중 변화를 살펴볼 때 참고합니다. [변형 · 중급] 준비물 없음
+- intraday-breaks-2 (원본 intraday-breaks-2.ts) 시간축 생략 구간이 있는 장중 차트: 장중 자료의 휴장 구간과 연속된 관측 구간을 구별할 때 참고합니다. [변형 · 중급] 준비물 없음
+- dataset-link (원본 dataset-link.ts) 같은 데이터로 연결한 차트: 하나의 표를 선·원 차트 등 여러 표현으로 연결해 보여줄 때 사용합니다. [변형 · 중급] 준비물 없음
+- matrix-sparkline (원본 matrix-sparkline.js) 표 안의 작은 추이 차트: 많은 항목의 변화 패턴을 작은 선 차트로 나란히 비교할 때 사용합니다. [변형 · 중급] 준비물 없음
+- bar-race (원본 bar-race.ts) 움직이는 막대 순위: 시간에 따라 값과 순위가 바뀌는 과정을 보여줄 때 사용합니다. [핵심 · 중급] 준비물 없음
+- bar-race-country (원본 bar-race-country.ts) 국가별 움직이는 순위: 여러 국가의 수치와 순위 변화를 시간 흐름에 맞춰 비교합니다. [핵심 · 중급] 준비물: 외부 데이터 파일(준비물 9), 외부 데이터 파일(준비물 12)
+- candlestick-simple (원본 candlestick-simple.ts) 기본 캔들 차트: 기간별 시가·고가·저가·종가 네 값을 함께 보여줄 때 사용합니다. [핵심 · 심화] 준비물 없음
+- custom-ohlc (원본 custom-ohlc.ts) 시가·고가·저가·종가 차트: 가격 범위와 시작·마감 값을 선 기호로 간결하게 표현합니다. [변형 · 기본] 준비물: 외부 데이터 파일(준비물 13)
+- candlestick-sh (원본 candlestick-sh.ts) 가격과 거래량을 살펴보는 캔들: 가격 움직임과 관련 거래 정보를 함께 탐색할 때 참고합니다. [변형 · 중급] 준비물 없음
+- candlestick-large (원본 candlestick-large.ts) 대규모 캔들 차트: 관측 기간이 긴 가격 자료를 빠르게 표시할 때 참고합니다. [변형 · 중급] 준비물 없음
+- candlestick-touch (원본 candlestick-touch.ts) 터치와 축 포인터를 연결한 캔들: 가격과 보조 차트의 같은 시점을 함께 확인하는 화면에 활용합니다. [변형 · 중급] 준비물 없음
+- candlestick-brush (원본 candlestick-brush.ts) 기간을 드래그로 고르는 캔들: 전체 가격 흐름에서 관심 기간을 선택해 확대할 때 사용합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 13)
+- candlestick-sh-2015 (원본 candlestick-sh-2015.ts) 특정 연도의 가격 추이: 한 기간의 시가·고가·저가·종가와 보조 수치를 함께 볼 때 참고합니다. [변형 · 중급] 준비물 없음
+- matrix-stock (원본 matrix-stock.ts) 종목별 차트를 모은 행렬: 여러 종목의 가격·추이를 같은 격자에서 살펴볼 때 참고합니다. [변형 · 중급] 준비물 없음
+- themeRiver-basic (원본 themeRiver-basic.ts) 기본 테마리버: 여러 항목의 활동량이 시간에 따라 커지고 줄어드는 흐름을 보여줍니다. [변형 · 중급] 준비물 없음
+- themeRiver-lastfm (원본 themeRiver-lastfm.ts) 음악 감상 흐름: 아티스트·주제별 활동량이 기간에 따라 바뀌는 모습을 보여줍니다. [변형 · 중급] 준비물 없음
+- calendar-simple (원본 calendar-simple.ts) 기본 달력 차트: 일별 수치를 달력의 날짜 위치와 연결하는 방법을 익힙니다. [핵심 · 중급] 준비물 없음
+- calendar-horizontal (원본 calendar-horizontal.ts) 가로형 달력 히트맵: 긴 기간의 일별 활동량을 가로로 펼쳐 비교합니다. [변형 · 중급] 준비물 없음
+- calendar-lunar (원본 calendar-lunar.ts) 음력 정보를 더한 달력: 양력 날짜와 음력 같은 보조 달력 정보를 함께 표시할 때 참고합니다. [변형 · 중급] 준비물 없음
+- custom-calendar-icon (원본 custom-calendar-icon.ts) 아이콘을 넣은 달력: 날짜별 상태나 사건을 색뿐 아니라 그림 기호로 표시합니다. [변형 · 심화] 준비물 없음
+- vc-multi-series-line (자체 예제) 여러 계열 선 차트: 여러 항목의 시간에 따른 변화를 한 차트에서 비교할 때 사용합니다. [핵심 · 기본] 준비물 없음
+
+## 구성 비중 (40개)
+
+- bar-stack-normalization (원본 bar-stack-normalization.ts) 100% 누적 막대: 전체 규모가 다른 집단의 구성 비율을 같은 길이로 비교합니다. [핵심 · 중급] 준비물 없음
+- bar-y-category-stack (원본 bar-y-category-stack.ts) 누적 가로 막대: 이름이 긴 항목들의 전체 규모와 세부 구성을 함께 비교합니다. [핵심 · 기본] 준비물 없음
+- pie-simple (원본 pie-simple.ts) 기본 원 차트 — 방문 경로: 서로 겹치지 않는 소수 항목의 구성 비율을 보여줄 때 사용합니다. [핵심 · 기본] 준비물 없음
+- pie-borderRadius (원본 pie-borderRadius.ts) 모서리가 둥근 도넛: 도넛의 구성 구간을 둥글게 표현하고 싶을 때 참고합니다. [변형 · 기본] 준비물 없음
+- pie-doughnut (원본 pie-doughnut.ts) 기본 도넛 차트: 전체의 구성을 보여주고 가운데 공간에 설명을 둘 때 사용합니다. [핵심 · 기본] 준비물 없음
+- pie-half-donut (원본 pie-half-donut.ts) 반원 도넛 차트: 좁은 세로 공간에서 구성 비중을 반원 형태로 표현할 때 참고합니다. [변형 · 기본] 준비물 없음
+- pie-padAngle (원본 pie-padAngle.ts) 구간 사이가 벌어진 원 차트: 구성 항목 사이의 경계를 간격으로 분명히 구별할 때 참고합니다. [변형 · 기본] 준비물 없음
+- pie-custom (원본 pie-custom.ts) 스타일을 조정한 원 차트: 색·라벨·배치를 바꿔 원 차트의 표현을 맞추고 싶을 때 참고합니다. [변형 · 중급] 준비물 없음
+- pie-pattern (원본 pie-pattern.ts) 무늬로 구별하는 원 차트: 색만으로 항목을 구별하기 어려울 때 패턴을 함께 사용합니다. [변형 · 중급] 준비물 없음
+- pie-roseType (원본 pie-roseType.ts) 장미형 차트: 각 항목의 크기를 반지름이나 면적으로 표현하는 방식을 살펴봅니다. [변형 · 중급] 준비물 없음
+- pie-roseType-simple (원본 pie-roseType-simple.ts) 간단한 장미형 차트: 원형으로 배열한 항목들의 상대적인 크기를 강조할 때 참고합니다. [변형 · 중급] 준비물 없음
+- pie-alignTo (원본 pie-alignTo.ts) 원 차트의 라벨 정렬: 원 바깥의 항목 이름을 일정한 위치에 정렬하고 싶을 때 참고합니다. [변형 · 중급] 준비물 없음
+- pie-labelLine-adjust (원본 pie-labelLine-adjust.ts) 원 차트의 연결선 조정: 항목 라벨과 조각을 잇는 선이 겹치지 않게 배치할 때 참고합니다. [변형 · 중급] 준비물 없음
+- pie-legend (원본 pie-legend.ts) 스크롤 범례가 있는 원 차트: 항목이 많아 범례가 길어질 때 탐색하는 방법을 참고합니다. [변형 · 중급] 준비물 없음
+- pie-rich-text (원본 pie-rich-text.ts) 자세한 라벨이 있는 원 차트: 항목 이름·수치·비율을 한 라벨에 함께 담을 때 참고합니다. [변형 · 중급] 준비물: 이미지 자산(준비물 2), 이미지 자산(준비물 3), 이미지 자산(준비물 4)
+- pie-nest (원본 pie-nest.ts) 여러 겹의 원 차트: 관련된 분류를 안쪽과 바깥쪽 원으로 나눠 표현할 때 참고합니다. [변형 · 중급] 준비물 없음
+- data-transform-multiple-pie (원본 data-transform-multiple-pie.ts) 집단별로 나눈 원 차트: 같은 자료를 집단별로 나눠 각각의 구성 비중을 살펴봅니다. [변형 · 중급] 준비물 없음
+- dataset-default (원본 dataset-default.ts) 데이터 표의 기본 연결: 표에서 차트의 항목과 계열이 자동 연결되는 방식을 익힐 때 참고합니다. [변형 · 중급] 준비물 없음
+- map-iceland-pie (원본 map-iceland-pie.ts) 지도 위의 원 차트: 지역 위치와 지역별 구성 비율을 함께 보여줄 때 사용합니다. [참고 · 중급] 준비물: 지도 자산(준비물 14)
+- calendar-pie (원본 calendar-pie.ts) 달력 안의 원 차트: 날짜별로 구성 비중이 어떻게 다른지 달력에서 살펴볼 때 사용합니다. [변형 · 심화] 준비물 없음
+- tree-legend (원본 tree-legend.ts) 여러 트리 비교: 서로 다른 계층 구조를 한 화면에서 비교할 때 사용합니다. [변형 · 중급] 준비물 없음
+- tree-orient-bottom-top (원본 tree-orient-bottom-top.ts) 아래에서 위로 펼친 트리: 시작 항목을 아래에 두고 상위 방향으로 관계를 전개할 때 참고합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 15)
+- tree-orient-right-left (원본 tree-orient-right-left.ts) 오른쪽에서 왼쪽으로 펼친 트리: 화면 구성에 맞춰 계층 구조의 진행 방향을 바꾸고 싶을 때 참고합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 15)
+- tree-polyline (원본 tree-polyline.ts) 꺾은 선으로 연결한 트리: 계층 사이의 연결을 직각선으로 명확하게 구분할 때 참고합니다. [변형 · 중급] 준비물 없음
+- tree-radial (원본 tree-radial.ts) 방사형 트리: 중심에서 바깥쪽으로 퍼지는 분류·계층을 보여줄 때 사용합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 15)
+- tree-vertical (원본 tree-vertical.ts) 위에서 아래로 펼친 트리: 조직도처럼 상위 항목에서 하위 항목으로 내려가는 구조를 보여줍니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 15)
+- treemap-sunburst-transition (원본 treemap-sunburst-transition.ts) 트리맵과 선버스트 전환: 같은 계층 자료를 사각형 면적과 원형 구조로 바꿔 비교합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 16)
+- treemap-disk (원본 treemap-disk.ts) 용량을 비교하는 트리맵: 폴더·파일처럼 계층이 있는 항목들의 차지하는 크기를 비교합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 17)
+- treemap-drill-down (원본 treemap-drill-down.ts) 상세로 들어가는 트리맵: 큰 분류를 선택해 하위 항목의 구성과 크기를 탐색할 때 사용합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 18)
+- treemap-obama (원본 treemap-obama.ts) 예산 구성 트리맵: 많은 지출 항목이 전체 예산에서 차지하는 규모를 비교합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 19)
+- treemap-show-parent (원본 treemap-show-parent.ts) 상위 분류명이 보이는 트리맵: 작은 항목들이 어느 큰 분류에 속하는지 함께 보여줄 때 사용합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 17)
+- treemap-simple (원본 treemap-simple.ts) 기본 트리맵: 많은 구성 항목의 상대적인 크기를 사각형 면적으로 비교합니다. [핵심 · 중급] 준비물 없음
+- treemap-visual (원본 treemap-visual.ts) 색의 농담을 더한 트리맵: 면적에 더해 색으로 다른 수치나 수준을 구분할 때 참고합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 19)
+- sunburst-simple (원본 sunburst-simple.ts) 기본 선버스트: 중심에서 바깥쪽으로 계층과 구성 비중을 함께 보여줍니다. [핵심 · 심화] 준비물 없음
+- sunburst-borderRadius (원본 sunburst-borderRadius.ts) 모서리가 둥근 선버스트: 계층별 원형 구간을 부드러운 모양으로 표현할 때 참고합니다. [변형 · 중급] 준비물 없음
+- sunburst-label-rotate (원본 sunburst-label-rotate.ts) 라벨 방향을 바꾼 선버스트: 좁은 원형 구간 안에서 항목 이름을 읽기 쉽게 배치합니다. [변형 · 중급] 준비물 없음
+- sunburst-monochrome (원본 sunburst-monochrome.ts) 단색 계열 선버스트: 여러 색 대신 같은 색의 농담으로 계층과 항목을 구분합니다. [변형 · 중급] 준비물 없음
+- sunburst-visualMap (원본 sunburst-visualMap.ts) 수치를 색에 연결한 선버스트: 계층 구조 안에서 값의 높고 낮음을 색으로 함께 보여줍니다. [변형 · 중급] 준비물 없음
+- sunburst-drink (원본 sunburst-drink.ts) 음료의 맛 분류: 여러 단계로 나뉘는 특성이나 분류 체계를 원형으로 탐색합니다. [변형 · 중급] 준비물 없음
+- sunburst-book (원본 sunburst-book.js) 책 기록의 계층 구조: 책처럼 분류와 하위 항목이 있는 기록을 원형 계층으로 보여줍니다. [변형 · 심화] 준비물 없음
+
+## 분포와 관계 (65개)
+
+- scatter-simple (원본 scatter-simple.ts) 기본 산점도: 두 수치가 함께 커지거나 작아지는 관계와 특이한 관측값을 살펴봅니다. [핵심 · 기본] 준비물 없음
+- scatter-anscombe-quartet (원본 scatter-anscombe-quartet.ts) 앤스컴의 네 가지 산점도: 요약 통계가 같아도 분포 모양은 다를 수 있음을 설명할 때 사용합니다. [변형 · 기본] 준비물 없음
+- scatter-clustering (원본 scatter-clustering.ts) 군집을 구분한 산점도: 비슷한 특성을 가진 관측값들이 어떤 집단을 이루는지 살펴봅니다. [참고 · 기본] 준비물: 확장 라이브러리(준비물 20)
+- scatter-clustering-process (원본 scatter-clustering-process.js) 군집화 과정을 보여주는 산점도: 관측값을 묶는 과정이 어떻게 진행되는지 학습용으로 보여줍니다. [참고 · 기본] 준비물: 확장 라이브러리(준비물 20)
+- scatter-exponential-regression (원본 scatter-exponential-regression.ts) 지수 회귀 산점도: 값이 빠르게 늘거나 줄어드는 관계를 지수 곡선으로 살펴볼 때 참고합니다. [참고 · 기본] 준비물: 확장 라이브러리(준비물 20)
+- scatter-effect (원본 scatter-effect.ts) 강조 효과가 있는 산점도: 관심 있는 위치나 관측값을 파동 효과로 강조할 때 사용합니다. [변형 · 중급] 준비물 없음
+- scatter-linear-regression (원본 scatter-linear-regression.ts) 직선 회귀 산점도: 두 수치의 직선적인 관계와 관측값의 흩어짐을 함께 살펴봅니다. [참고 · 중급] 준비물: 확장 라이브러리(준비물 20)
+- scatter-polynomial-regression (원본 scatter-polynomial-regression.ts) 다항식 회귀 산점도: 직선으로 설명하기 어려운 굽은 관계를 탐색할 때 참고합니다. [참고 · 중급] 준비물: 확장 라이브러리(준비물 20)
+- scatter-jitter (원본 scatter-jitter.ts) 겹친 점을 펼친 산점도: 같은 위치에 몰린 관측점을 조금씩 흩어 분포를 확인할 때 사용합니다. [변형 · 중급] 준비물 없음
+- scatter-punchCard (원본 scatter-punchCard.ts) 요일·시간대 점 크기 차트: 요일과 시간대별 활동량을 점의 크기로 비교할 때 사용합니다. [변형 · 중급] 준비물 없음
+- scatter-single-axis (원본 scatter-single-axis.ts) 한 축 위의 산점도: 하나의 수치가 어느 위치에 몰려 있는지 항목별로 살펴봅니다. [변형 · 중급] 준비물 없음
+- scatter-weight (원본 scatter-weight.ts) 키와 몸무게의 산점도: 두 신체 측정값처럼 연관된 수치의 분포를 집단별로 비교합니다. [변형 · 중급] 준비물 없음
+- scatter-aggregate-bar (원본 scatter-aggregate-bar.ts) 산점도를 막대로 집계하기: 개별 관측값과 집단별 요약값을 오가며 살펴보고 싶을 때 참고합니다. [변형 · 중급] 준비물 없음
+- scatter-label-align-right (원본 scatter-label-align-right.ts) 산점도 라벨의 배치 조정: 관측점 옆의 이름이 겹치지 않도록 배치를 조절할 때 참고합니다. [변형 · 중급] 준비물 없음
+- scatter-label-align-top (원본 scatter-label-align-top.ts) 점 위에 정렬한 라벨: 점의 이름이나 수치를 위쪽에 놓아 읽기 쉽게 만들 때 참고합니다. [변형 · 중급] 준비물 없음
+- scatter-symbol-morph (원본 scatter-symbol-morph.ts) 모양이 바뀌는 산점도 기호: 표현 방식이 바뀔 때 같은 관측값의 연결성을 보여주고 싶을 때 참고합니다. [변형 · 중급] 준비물 없음
+- scatter-large (원본 scatter-large.ts) 대규모 산점도: 아주 많은 관측점의 전체 분포와 렌더링 성능을 살펴봅니다. [변형 · 중급] 준비물 없음
+- scatter-nebula (원본 scatter-nebula.ts) 성운 형태의 산점도: 많은 점으로 공간적인 형태나 시각 효과를 만드는 방법을 참고합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 21)
+- scatter-stream-visual (원본 scatter-stream-visual.ts) 흐르는 점과의 상호작용: 움직이는 관측점에 반응하는 시각적 탐색 화면을 만들 때 참고합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 22)
+- bubble-gradient (원본 bubble-gradient.ts) 그라데이션 버블 차트: 두 좌표에 점 크기를 더해 세 번째 수치까지 비교할 때 사용합니다. [핵심 · 중급] 준비물 없음
+- scatter-aqi-color (원본 scatter-aqi-color.ts) 대기질을 색으로 표시한 산점도: 두 수치의 관계와 대기질 상태 같은 추가 정보를 함께 보여줍니다. [변형 · 심화] 준비물 없음
+- scatter-nutrients (원본 scatter-nutrients.ts) 영양 성분 산점도: 식품의 두 성분 수치를 비교하고 특이한 항목을 찾을 때 참고합니다. [변형 · 심화] 준비물: 외부 데이터 파일(준비물 23)
+- scatter-nutrients-matrix (원본 scatter-nutrients-matrix.ts) 영양 성분 산점도 행렬: 여러 영양 성분의 관계를 두 변수씩 나눠 비교할 때 사용합니다. [변형 · 심화] 준비물: 외부 데이터 파일(준비물 23)
+- scatter-polar-punchCard (원본 scatter-polar-punchCard.ts) 원형 시간대 활동 차트: 반복되는 요일·시간 활동량을 극좌표의 점 크기로 표현합니다. [변형 · 심화] 준비물 없음
+- scatter-life-expectancy-timeline (원본 scatter-life-expectancy-timeline.js) 기대수명과 소득의 변화: 시간에 따른 국가별 두 지표와 규모 차이를 버블로 비교할 때 참고합니다. [변형 · 심화] 준비물: 외부 데이터 파일(준비물 24)
+- scatter-painter-choice (원본 scatter-painter-choice.ts) 화가들의 색상 선택 비교: 여러 집단이 선택한 색의 분포를 시각적으로 비교할 때 참고합니다. [변형 · 심화] 준비물: 외부 데이터 파일(준비물 25)
+- scatter-logarithmic-regression (원본 scatter-logarithmic-regression.ts) 로그 회귀 산점도: 초기에 빠르게 변하고 이후 완만해지는 관계를 탐색할 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 20)
+- geo-choropleth-scatter (원본 geo-choropleth-scatter.ts) 지역 색상과 점을 함께 표시한 지도: 지역별 수준과 개별 지점의 위치를 동시에 보여줄 때 사용합니다. [참고 · 중급] 준비물: 지도 자산(준비물 14)
+- scatter-matrix (원본 scatter-matrix.ts) 산점도 행렬: 여러 수치 열 사이의 관계를 한 쌍씩 빠르게 살펴볼 때 사용합니다. [변형 · 심화] 준비물 없음
+- calendar-charts (원본 calendar-charts.ts) 달력에 배치한 여러 차트: 날짜별 수치를 작은 차트로 표현해 일별 패턴을 살펴봅니다. [변형 · 심화] 준비물 없음
+- data-transform-aggregate (원본 data-transform-aggregate.js) 원자료를 요약한 상자 수염: 개별 측정값을 분포 요약값으로 바꾸는 과정을 익힐 때 참고합니다. [참고 · 중급] 준비물: 외부 데이터 파일(준비물 9), 확장 라이브러리(준비물 26)
+- boxplot-light-velocity (원본 boxplot-light-velocity.ts) 측정값 분포의 상자 수염: 중앙값·분포 폭·이상치를 함께 보고 여러 측정 집단을 비교합니다. [핵심 · 심화] 준비물 없음
+- boxplot-light-velocity2 (원본 boxplot-light-velocity2.ts) 가로형 상자 수염: 이름이 긴 집단들의 중앙값과 분포 범위를 가로로 비교합니다. [변형 · 중급] 준비물 없음
+- boxplot-multi (원본 boxplot-multi.ts) 집단별 상자 수염 비교: 여러 조건이나 시기별 분포가 얼마나 다른지 살펴볼 때 사용합니다. [변형 · 중급] 준비물 없음
+- heatmap-cartesian (원본 heatmap-cartesian.ts) 행·열 히트맵: 요일×시간대처럼 두 기준이 만나는 값의 크기를 색으로 비교합니다. [핵심 · 중급] 준비물 없음
+- heatmap-large (원본 heatmap-large.ts) 대규모 히트맵: 많은 격자 값의 분포와 밀집 구간을 한눈에 살펴볼 때 사용합니다. [변형 · 중급] 준비물 없음
+- heatmap-large-piecewise (원본 heatmap-large-piecewise.ts) 등급별 색상 히트맵: 연속값을 등급으로 나누고 각 구간을 다른 색으로 보여줍니다. [변형 · 중급] 준비물 없음
+- calendar-heatmap (원본 calendar-heatmap.ts) 달력 히트맵: 하루 단위 활동량이 언제 많고 적었는지 달력에서 살펴봅니다. [변형 · 기본] 준비물 없음
+- calendar-vertical (원본 calendar-vertical.ts) 세로형 달력 히트맵: 세로로 긴 화면에 날짜별 활동량을 배치할 때 참고합니다. [변형 · 기본] 준비물 없음
+- graph-force2 (원본 graph-force2.ts) 힘 기반으로 배치한 관계망: 서로 연결된 항목들이 어떤 무리를 이루는지 탐색할 때 사용합니다. [변형 · 기본] 준비물 없음
+- graph-grid (원본 graph-grid.ts) 좌표에 맞춰 배치한 관계망: 각 항목의 수치 좌표와 연결 관계를 동시에 보여줄 때 사용합니다. [변형 · 중급] 준비물 없음
+- graph-force (원본 graph-force.ts) 상호작용하는 힘 기반 관계망: 연결된 항목을 움직여 보며 관계 구조를 탐색하는 화면에 활용합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 27)
+- graph-label-overlap (원본 graph-label-overlap.ts) 겹치는 이름을 숨긴 관계망: 항목이 많은 관계망에서 이름이 겹쳐 읽기 어려울 때 참고합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 27)
+- graph (원본 graph.ts) 인물 관계망 — 레 미제라블: 이야기 속 인물처럼 서로 연결된 대상의 관계를 살펴봅니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 27)
+- graph-circular-layout (원본 graph-circular-layout.ts) 원형으로 배치한 인물 관계망: 항목들을 원 둘레에 놓고 집단 사이의 연결을 비교합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 27)
+- graph-force-dynamic (원본 graph-force-dynamic.ts) 항목이 추가되는 관계망: 시간에 따라 점과 연결이 늘어나는 과정을 보여줄 때 참고합니다. [변형 · 심화] 준비물 없음
+- graph-life-expectancy (원본 graph-life-expectancy.ts) 기대수명 자료의 관계 표현: 수치 정보가 붙은 항목들을 연결 구조로 함께 살펴볼 때 참고합니다. [변형 · 심화] 준비물: 외부 데이터 파일(준비물 24)
+- graph-webkit-dep (원본 graph-webkit-dep.ts) 소프트웨어 구성 요소의 의존 관계: 어떤 구성 요소가 다른 요소에 의존하는지 탐색할 때 사용합니다. [변형 · 심화] 준비물: 외부 데이터 파일(준비물 28)
+- graph-npm (원본 graph-npm.ts) 패키지 의존 관계망: 라이브러리 패키지 사이의 연결과 의존 구조를 살펴봅니다. [변형 · 심화] 준비물: 외부 데이터 파일(준비물 29)
+- calendar-graph (원본 calendar-graph.ts) 달력 위의 관계망: 날짜별 위치에 연결을 배치해 일정이나 날짜 사이 관계를 보여줍니다. [변형 · 중급] 준비물 없음
+- parallel-simple (원본 parallel-simple.ts) 기본 평행 좌표: 여러 수치 열을 가진 관측값들의 공통 패턴과 차이를 살펴봅니다. [핵심 · 심화] 준비물 없음
+- parallel-aqi (원본 parallel-aqi.ts) 대기질 지표의 평행 좌표: 여러 환경 지표를 동시에 비교해 비슷한 관측 집단을 찾습니다. [변형 · 중급] 준비물 없음
+- parallel-nutrients (원본 parallel-nutrients.ts) 영양 성분의 평행 좌표: 여러 성분을 기준으로 식품의 특성을 한꺼번에 비교합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 23)
+- matrix-simple (원본 matrix-simple.ts) 기본 행렬 차트: 행과 열이 만나는 격자에 수치나 차트를 배치할 때 참고합니다. [변형 · 기본] 준비물 없음
+- matrix-correlation-heatmap (원본 matrix-correlation-heatmap.ts) 상관관계 히트맵 행렬: 여러 변수 사이의 상관계수를 색으로 빠르게 비교합니다. [변형 · 중급] 준비물 없음
+- matrix-correlation-scatter (원본 matrix-correlation-scatter.ts) 상관관계 산점도 행렬: 변수 간 관계를 요약 수치와 실제 점의 분포로 살펴봅니다. [변형 · 중급] 준비물 없음
+- matrix-covariance (원본 matrix-covariance.ts) 공분산 행렬: 여러 수치가 함께 변하는 정도를 행·열 조합으로 비교합니다. [변형 · 중급] 준비물 없음
+- matrix-graph (원본 matrix-graph.ts) 행렬 안의 관계망: 격자 구조 안에 관계망을 배치해 집단별 연결을 살펴봅니다. [변형 · 중급] 준비물 없음
+- matrix-pie (원본 matrix-pie.ts) 행렬 안의 원 차트: 두 기준으로 나뉜 각 집단의 구성 비중을 비교합니다. [변형 · 중급] 준비물 없음
+- matrix-confusion (원본 matrix-confusion.ts) 분류 결과의 혼동 행렬: 실제 분류와 예측 분류가 일치하거나 어긋난 건수를 비교합니다. [변형 · 중급] 준비물 없음
+- matrix-grid-layout (원본 matrix-grid-layout.js) 화면 크기에 맞추는 행렬 배치: 여러 차트를 화면 크기에 맞는 격자로 정렬할 때 참고합니다. [참고 · 중급] 준비물 없음
+- matrix-periodic-table (원본 matrix-periodic-table.ts) 행렬로 만든 주기율표: 규칙적인 표 안에 항목별 속성과 정보를 배치하는 방법을 참고합니다. [참고 · 심화] 준비물 없음
+- matrix-mbti (원본 matrix-mbti.ts) 유형별 조합 비교표: 두 유형의 조합별 정보를 표로 보여주는 방식을 참고하되, 예제 내용을 검증된 사실로 해석하지 않습니다. [변형 · 심화] 준비물 없음
+- bar-histogram (원본 bar-histogram.ts) 히스토그램: 연속된 수치를 구간으로 나누고 어느 범위에 많이 몰렸는지 살펴봅니다. [핵심 · 중급] 준비물: 확장 라이브러리(준비물 20)
+- dataset-encode1 (원본 dataset-encode1.ts) 표의 열과 행렬 연결: 표의 각 열을 격자 안 차트의 축·값에 연결하는 방법을 참고합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 9)
+
+## 흐름과 증감 (19개)
+
+- bar-waterfall (원본 bar-waterfall.ts) 폭포 차트 — 변화의 합: 시작값에 여러 증가·감소가 더해져 최종값이 되는 과정을 설명합니다. [핵심 · 중급] 준비물 없음
+- bar-waterfall2 (원본 bar-waterfall2.ts) 폭포 차트 — 누적 증감: 여러 단계의 증감이 잔액이나 실적에 미치는 영향을 차례로 보여줍니다. [핵심 · 중급] 준비물 없음
+- graph-simple (원본 graph-simple.ts) 기본 관계망: 사람·서비스·개념 사이의 연결을 점과 선으로 표현할 때 사용합니다. [핵심 · 심화] 준비물 없음
+- tree-basic (원본 tree-basic.ts) 왼쪽에서 오른쪽으로 펼친 트리: 조직·분류·폴더처럼 상하 관계가 있는 구조를 단계별로 보여줍니다. [핵심 · 중급] 준비물: 외부 데이터 파일(준비물 15)
+- sankey-simple (원본 sankey-simple.ts) 기본 생키 차트: 출발지에서 도착지로 이동하는 양을 선의 굵기로 보여줍니다. [핵심 · 심화] 준비물 없음
+- sankey-vertical (원본 sankey-vertical.ts) 세로형 생키 차트: 위에서 아래로 흐르는 단계별 이동량을 표현할 때 사용합니다. [변형 · 기본] 준비물 없음
+- sankey-itemstyle (원본 sankey-itemstyle.ts) 항목별 스타일이 다른 생키: 특정 출발지·도착지나 흐름의 단계를 다른 색으로 강조합니다. [변형 · 중급] 준비물 없음
+- sankey-levels (원본 sankey-levels.ts) 단계별 스타일을 지정한 생키: 유입·처리·결과처럼 여러 단계의 흐름을 구분해 보여줍니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 30)
+- sankey-energy (원본 sankey-energy.ts) 그라데이션 연결선 생키: 출발지와 도착지의 색을 연결해 흐름의 양쪽 대상을 알아보기 쉽게 합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 31)
+- sankey-nodeAlign-left (원본 sankey-nodeAlign-left.ts) 왼쪽 기준으로 정렬한 생키: 출발 단계를 기준으로 노드를 정렬해 흐름의 구조를 비교합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 31)
+- sankey-nodeAlign-right (원본 sankey-nodeAlign-right.ts) 오른쪽 기준으로 정렬한 생키: 도착 단계를 기준으로 흐름이 모이는 구조를 보여줍니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 31)
+- funnel (원본 funnel.ts) 기본 깔때기 차트: 방문·신청·완료처럼 단계별로 남는 수량을 보여줍니다. [핵심 · 기본] 준비물 없음
+- funnel-align (원본 funnel-align.ts) 깔때기 비교: 여러 집단의 단계별 수량을 나란히 비교할 때 참고합니다. [변형 · 중급] 준비물 없음
+- funnel-customize (원본 funnel-customize.ts) 스타일을 조정한 깔때기: 단계별 라벨·배치·색을 바꿔 전환 과정을 설명할 때 참고합니다. [변형 · 중급] 준비물 없음
+- funnel-mutiple (원본 funnel-mutiple.ts) 여러 깔때기를 함께 보기: 여러 조건의 전환 단계를 한 화면에서 비교할 때 사용합니다. [변형 · 중급] 준비물 없음
+- chord-simple (원본 chord-simple.ts) 기본 코드 다이어그램: 집단 사이의 연결량을 원형 띠의 굵기로 비교합니다. [핵심 · 심화] 준비물 없음
+- chord-minAngle (원본 chord-minAngle.ts) 작은 항목의 각도를 확보한 코드: 연결량이 작은 항목도 원 둘레에서 알아볼 수 있게 조정합니다. [변형 · 기본] 준비물 없음
+- chord-lineStyle-color (원본 chord-lineStyle-color.ts) 연결선 색을 바꾼 코드: 어느 집단에서 나온 연결인지 색으로 구분할 때 참고합니다. [변형 · 중급] 준비물 없음
+- chord-style (원본 chord-style.ts) 스타일을 조정한 코드 다이어그램: 원형 관계 표현의 색·선·라벨을 조정할 때 참고합니다. [변형 · 심화] 준비물 없음
+
+## 응용 (85개)
+
+- geo-graph (원본 geo-graph.ts) 지도 위의 관계망: 장소의 실제 위치와 장소 사이의 연결 관계를 함께 보여줄 때 사용합니다. [참고 · 중급] 준비물: 지도 자산(준비물 5)
+- geo-beef-cuts (원본 geo-beef-cuts.ts) 부위별 수치를 표시한 도형: 지도 대신 부위 그림을 사용해 영역별 값을 선택하고 비교할 때 참고합니다. [참고 · 중급] 준비물: 지도 자산(준비물 32)
+- geo-organ (원본 geo-organ.js) 신체 도형에 표시한 데이터: 인체처럼 임의의 SVG 영역에 부위별 정보를 연결할 때 참고합니다. [참고 · 중급] 준비물: 지도 자산(준비물 33)
+- geo-seatmap-flight (원본 geo-seatmap-flight.ts) 선택 가능한 항공 좌석도: 좌석 위치와 상태를 그림 위에서 확인하고 선택하는 화면에 활용합니다. [참고 · 중급] 준비물: 지도 자산(준비물 34)
+- geo-svg-lines (원본 geo-svg-lines.ts) SVG 도형 위의 경로: 사용자 정의 도형 안에 이동 경로나 연결선을 그릴 때 참고합니다. [참고 · 중급] 준비물: 지도 자산(준비물 35)
+- geo-svg-map (원본 geo-svg-map.ts) SVG로 만든 지도: 직접 준비한 벡터 그림의 구역별 값을 표시하고 싶을 때 참고합니다. [참고 · 중급] 준비물: 지도 자산(준비물 36)
+- geo-svg-scatter-simple (원본 geo-svg-scatter-simple.ts) SVG 도형 위의 점: 시설 배치도 같은 벡터 그림에 관측 위치를 표시할 때 사용합니다. [참고 · 중급] 준비물: 지도 자산(준비물 37)
+- geo-svg-traffic (원본 geo-svg-traffic.ts) SVG 교통 흐름 표현: 도로·시설 그림에서 이동 방향과 흐름을 보여줄 때 참고합니다. [참고 · 중급] 준비물: 지도 자산(준비물 38)
+- lines-ny (원본 lines-ny.ts) 뉴욕 도로의 대규모 선 지도: 매우 많은 선분으로 구성된 도로망을 그리는 방법을 참고합니다. [참고 · 중급] 준비물: 외부 데이터 파일(준비물 39)
+- map-bar-morph (원본 map-bar-morph.ts) 지도와 막대의 전환: 지역의 위치와 수치 순위를 오가며 비교하고 싶을 때 사용합니다. [참고 · 중급] 준비물: 지도 자산(준비물 40)
+- map-HK (원본 map-HK.ts) 지역별 인구 밀도 지도: 지역 면적을 색으로 채워 밀도 같은 수치의 차이를 비교합니다. [참고 · 중급] 준비물: 지도 자산(준비물 41)
+- map-usa (원본 map-usa.ts) 지역별 인구 지도: 지역에 연결된 통계값을 지도 위에 색으로 표시할 때 참고합니다. [참고 · 중급] 준비물: 지도 자산(준비물 40)
+- map-usa-projection (원본 map-usa-projection.ts) 투영법을 적용한 통계 지도: 지리 좌표를 화면에 투영하며 지역별 수치를 표현할 때 참고합니다. [참고 · 심화] 준비물: 지도 자산(준비물 40), 확장 라이브러리(준비물 42)
+- custom-hexbin (원본 custom-hexbin.js) 육각형으로 집계한 지도: 밀집된 위치 데이터를 육각형 구역으로 묶어 분포를 보여줍니다. [참고 · 심화] 준비물: 지도 자산(준비물 43), 외부 데이터 파일(준비물 44), 외부 데이터 파일(준비물 45)
+- custom-profit (원본 custom-profit.ts) 수익을 표현한 사용자 정의 차트: 기본 차트만으로 표현하기 어려운 수익 관련 도형을 만들 때 참고합니다. [변형 · 기본] 준비물 없음
+- custom-error-scatter (원본 custom-error-scatter.ts) 오차 범위가 있는 산점도: 측정값의 위치와 각 관측값의 불확실성을 함께 보여줍니다. [변형 · 중급] 준비물 없음
+- custom-bar-trend (원본 custom-bar-trend.ts) 추이 정보를 더한 사용자 정의 막대: 막대의 크기에 변화 방향을 함께 표현하고 싶을 때 참고합니다. [변형 · 중급] 준비물 없음
+- custom-cartesian-polygon (원본 custom-cartesian-polygon.ts) 좌표평면에 그린 다각형: 데이터 좌표에 맞춰 범위나 형태를 다각형으로 그릴 때 참고합니다. [변형 · 중급] 준비물 없음
+- custom-error-bar (원본 custom-error-bar.ts) 오차 막대: 평균이나 추정값과 함께 변동·오차 범위를 보여줍니다. [변형 · 중급] 준비물 없음
+- custom-profile (원본 custom-profile.js) 시간 구간 프로필: 항목별 시작 시점과 지속 시간을 가로 구간으로 비교합니다. [참고 · 중급] 준비물 없음
+- cycle-plot (원본 cycle-plot.js) 주기별 패턴 비교: 요일·월처럼 반복되는 주기 안의 패턴과 장기 변화를 함께 살펴봅니다. [변형 · 중급] 준비물 없음
+- custom-gantt-flight (원본 custom-gantt-flight.js) 항공편 일정 간트 차트: 항목별 시작·종료 시각과 일정의 겹침을 비교합니다. [참고 · 중급] 준비물: 외부 데이터 파일(준비물 46)
+- custom-polar-heatmap (원본 custom-polar-heatmap.ts) 극좌표 히트맵: 반복되는 주기와 구간별 수치를 원형 격자의 색으로 표현합니다. [변형 · 중급] 준비물 없음
+- flame-graph (원본 flame-graph.ts) 플레임 그래프: 계층별 처리 시간이나 자원 사용량이 어디에 집중되는지 살펴봅니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 47)
+- wind-barb (원본 wind-barb.ts) 풍향·풍속 기호 차트: 관측 위치나 시점별 바람의 방향과 세기를 함께 표시합니다. [변형 · 중급] 준비물: 외부 데이터 파일(준비물 48), 이미지 자산(준비물 2), 이미지 자산(준비물 3), 이미지 자산(준비물 4)
+- custom-wind (원본 custom-wind.ts) 바람 벡터 차트: 방향과 크기가 있는 관측값을 화살표 형태로 표현합니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 49)
+- custom-gauge (원본 custom-gauge.js) 직접 그린 게이지: 기본 계기판과 다른 모양의 상태 표시를 만들 때 참고합니다. [변형 · 심화] 준비물: 이미지 자산(준비물 50)
+- geo-svg-custom-effect (원본 geo-svg-custom-effect.ts) SVG 도형의 사용자 정의 효과: 지도나 도형 위에 특수한 강조·움직임을 더할 때 참고합니다. [참고 · 중급] 준비물: 지도 자산(준비물 37)
+- pie-parliament-transition (원본 pie-parliament-transition.ts) 의석 배치와 원 차트의 전환: 집단별 수량을 개별 점의 배열과 구성 비율로 바꿔 보여줍니다. [변형 · 심화] 준비물 없음
+- circle-packing-with-d3 (원본 circle-packing-with-d3.js) 원을 채워 넣은 계층 차트: 항목의 계층과 상대적인 크기를 겹치지 않는 원으로 표현합니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 51), 확장 라이브러리(준비물 42)
+- custom-spiral-race (원본 custom-spiral-race.js) 나선형 순위 애니메이션: 시간에 따라 변하는 수치를 나선 배치로 표현하는 실험에 참고합니다. [변형 · 심화] 준비물 없음
+- graphic-stroke-animation (원본 graphic-stroke-animation.ts) 윤곽선이 그려지는 애니메이션: 글자나 도형의 선을 따라 나타나는 소개 효과를 만들 때 참고합니다. [참고 · 중급] 준비물 없음
+- graphic-loading (원본 graphic-loading.ts) 사용자 정의 로딩 애니메이션: 자료를 기다리는 동안 표시할 움직임을 만들 때 참고합니다. [참고 · 심화] 준비물 없음
+- graphic-wave-animation (원본 graphic-wave-animation.js) 물결 애니메이션: 차트 안의 도형으로 반복되는 물결 효과를 구현할 때 참고합니다. [참고 · 심화] 준비물 없음
+- globe-echarts-gl-hello-world (원본 gl/globe-echarts-gl-hello-world.js) 기본 3D 지구: 구형 지구를 만들고 지리 정보를 올리는 시작 예제로 참고합니다. [참고 · 기본] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 53), 이미지 자산(준비물 54), 이미지 자산(준비물 55)
+- globe-atmosphere (원본 gl/globe-atmosphere.js) 대기 효과가 있는 3D 지구: 지구 주변의 대기와 조명을 포함한 표현을 만들 때 참고합니다. [참고 · 기본] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 56), 이미지 자산(준비물 54)
+- globe-layers (원본 gl/globe-layers.js) 여러 겹으로 표현한 지구: 지표와 구름처럼 서로 다른 정보를 여러 층으로 배치합니다. [참고 · 기본] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 57), 이미지 자산(준비물 58), 이미지 자산(준비물 56), 이미지 자산(준비물 59), 이미지 자산(준비물 54)
+- animating-contour-on-globe (원본 gl/animating-contour-on-globe.js) 지구 위의 등고선 애니메이션: 구면을 따라 움직이는 등고선 표현을 만들 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 42), 확장 라이브러리(준비물 52), 이미지 자산(준비물 57), 이미지 자산(준비물 60), 이미지 자산(준비물 54)
+- globe-contour-paint (원본 gl/globe-contour-paint.js) 등고선 무늬의 지구: 지구 표면을 등고선 형태로 꾸미는 시각 효과를 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 42), 확장 라이브러리(준비물 52), 이미지 자산(준비물 57), 이미지 자산(준비물 60), 이미지 자산(준비물 54)
+- globe-displacement (원본 gl/globe-displacement.js) 높낮이가 있는 3D 지구: 표면의 지형 기복을 입체적으로 표현하고 싶을 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 57), 이미지 자산(준비물 53)
+- globe-moon (원본 gl/globe-moon.js) 3D 달: 구형 천체에 표면 이미지와 조명을 적용하는 방법을 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 61), 이미지 자산(준비물 62), 이미지 자산(준비물 53), 이미지 자산(준비물 54)
+- iron-globe (원본 gl/iron-globe.js) 금속 재질의 지구: 구형 표면의 재질과 빛 반사를 조정하는 방법을 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 63), 이미지 자산(준비물 64), 이미지 자산(준비물 57), 이미지 자산(준비물 53), 이미지 자산(준비물 54), 이미지 자산(준비물 55)
+- bar3d-dataset (원본 gl/bar3d-dataset.js) 데이터 표로 그린 3D 막대: 두 기준이 만나는 값의 크기를 막대 높이로 표현합니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 9), 확장 라이브러리(준비물 52)
+- bar3d-global-population (원본 gl/bar3d-global-population.js) 인구 분포의 3D 막대: 지리적 위치별 규모를 막대 높이로 보여줄 때 참고합니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 65), 확장 라이브러리(준비물 52), 이미지 자산(준비물 66)
+- bar3d-myth (원본 gl/bar3d-myth.js) 3D 막대의 표현 실험: 많은 입체 막대를 배치한 시각 표현을 살펴볼 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 66), 이미지 자산(준비물 67), 이미지 자산(준비물 54)
+- bar3d-noise-modified-from-marpi-demo (원본 gl/bar3d-noise-modified-from-marpi-demo.js) 노이즈 기반 3D 막대: 수식으로 만든 높낮이 패턴을 입체 막대로 표현할 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 확장 라이브러리(준비물 68), 이미지 자산(준비물 53)
+- bar3d-punch-card (원본 gl/bar3d-punch-card.js) 요일·시간대 3D 막대: 두 범주 조합별 활동량을 높이로 비교하는 방식을 살펴봅니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52)
+- bar3d-simplex-noise (원본 gl/bar3d-simplex-noise.js) 연속 노이즈 3D 막대: 부드럽게 변하는 가상 높이 패턴을 생성해 표현할 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 확장 라이브러리(준비물 68)
+- bar3d-voxelize-image (원본 gl/bar3d-voxelize-image.js) 이미지를 입체 블록으로 표현하기: 이미지의 형태를 작은 입체 블록으로 바꾸는 효과를 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 69), 이미지 자산(준비물 53)
+- global-population-bar3d-on-globe (원본 gl/global-population-bar3d-on-globe.js) 지구 위의 인구 막대: 전 세계의 위치와 수치 규모를 구형 지구 위에 함께 표시합니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 65), 확장 라이브러리(준비물 52), 이미지 자산(준비물 54), 이미지 자산(준비물 55)
+- image-to-bar3d (원본 gl/image-to-bar3d.js) 이미지를 3D 막대로 바꾸기: 이미지의 색이나 밝기 정보를 막대 배치로 표현할 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 66)
+- metal-bar3d (원본 gl/metal-bar3d.js) 금속 재질 3D 막대: 입체 막대의 반사와 재질을 조정하고 싶을 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 확장 라이브러리(준비물 68), 이미지 자산(준비물 53)
+- stacked-bar3d (원본 gl/stacked-bar3d.js) 누적 3D 막대: 여러 구성값을 쌓은 입체 막대의 표현을 살펴봅니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 확장 라이브러리(준비물 68)
+- transparent-bar3d (원본 gl/transparent-bar3d.js) 투명한 3D 막대: 겹치는 입체 막대를 투명도로 구분하는 방법을 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52)
+- scatter3d (원본 gl/scatter3d.js) 기본 3D 산점도: 세 수치의 좌표 관계를 회전하며 탐색할 때 사용합니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 23), 확장 라이브러리(준비물 52)
+- scatter3D-dataset (원본 gl/scatter3D-dataset.js) 데이터 표로 그린 3D 산점도: 표의 세 수치 열을 입체 좌표에 연결하는 방법을 참고합니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 9), 확장 라이브러리(준비물 52)
+- scatter3d-globe-population (원본 gl/scatter3d-globe-population.js) 인구 분포의 3D 산점도: 지리적 분포와 관측 규모를 입체 공간의 점으로 살펴봅니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 65), 확장 라이브러리(준비물 52), 이미지 자산(준비물 57), 이미지 자산(준비물 60), 이미지 자산(준비물 54)
+- scatter3d-orthographic (원본 gl/scatter3d-orthographic.js) 원근 왜곡을 줄인 3D 산점도: 가까운 점과 먼 점의 원근 차이를 줄여 비교할 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 확장 라이브러리(준비물 68)
+- scatter3d-scatter (원본 gl/scatter3d-scatter.js) 3D와 2D 산점도 함께 보기: 입체 분포와 두 변수씩의 관계를 번갈아 확인할 때 사용합니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 9), 확장 라이브러리(준비물 52)
+- scatter3d-simplex-noise (원본 gl/scatter3d-simplex-noise.js) 노이즈 기반 3D 산점도: 수식으로 생성한 입체 점 분포를 탐색할 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 확장 라이브러리(준비물 68)
+- image-surface-sushuang (원본 gl/image-surface-sushuang.js) 이미지를 적용한 3D 곡면: 이미지나 질감을 입체 표면에 입히는 방법을 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 66)
+- metal-surface (원본 gl/metal-surface.js) 금속 재질의 3D 곡면: 곡면의 재질과 조명에 따른 시각 효과를 비교할 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 66)
+- parametric-surface-rose (원본 gl/parametric-surface-rose.js) 매개변수로 만든 장미 곡면: 수식의 매개변수가 만드는 입체 형태를 설명할 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 70), 이미지 자산(준비물 66)
+- simple-surface (원본 gl/simple-surface.js) 기본 3D 곡면: 두 입력값에 따른 결과값의 높낮이를 곡면으로 살펴봅니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52)
+- sphere-parametric-surface (원본 gl/sphere-parametric-surface.js) 구형 매개변수 곡면: 매개변수식으로 구형 표면을 만드는 방법을 익힐 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52)
+- surface-breather (원본 gl/surface-breather.js) 브리더 곡면: 특수한 수학 곡면의 구조를 입체로 관찰할 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 66)
+- surface-golden-rose (원본 gl/surface-golden-rose.js) 금빛 장미 곡면: 수식으로 만든 곡면에 재질과 빛을 적용하는 표현을 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 53)
+- surface-leather (원본 gl/surface-leather.js) 가죽 질감의 곡면: 곡면에 질감과 재질을 적용하는 방법을 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 71), 이미지 자산(준비물 72), 이미지 자산(준비물 73), 이미지 자산(준비물 53)
+- surface-mollusc-shell (원본 gl/surface-mollusc-shell.js) 조개껍데기 곡면: 반복·나선 구조의 수학적 형태를 입체로 살펴볼 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 66)
+- surface-theme-roses (원본 gl/surface-theme-roses.js) 여러 스타일의 장미 곡면: 같은 형태에 다른 색과 재질을 적용한 결과를 비교합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 이미지 자산(준비물 53)
+- surface-wave (원본 gl/surface-wave.js) 물결 곡면: 주기적으로 높낮이가 변하는 표면을 표현할 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52)
+- map3d-buildings (원본 gl/map3d-buildings.js) 3D 건물 지도: 건물의 위치와 높이를 함께 보여주는 공간 시각화에 참고합니다. [참고 · 심화] 준비물: 지도 자산(준비물 43), 외부 데이터 파일(준비물 74), 확장 라이브러리(준비물 52), 이미지 자산(준비물 53)
+- map3d-wood-city (원본 gl/map3d-wood-city.js) 나무 재질의 3D 도시: 입체 지도에 일관된 재질과 조명을 적용할 때 참고합니다. [참고 · 심화] 준비물: 지도 자산(준비물 43), 외부 데이터 파일(준비물 74), 확장 라이브러리(준비물 52), 이미지 자산(준비물 66), 이미지 자산(준비물 75)
+- lines3d-airline-on-globe (원본 gl/lines3d-airline-on-globe.js) 지구 위의 항공 노선: 여러 지역을 연결하는 장거리 이동 경로를 지구 위에 표시합니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 76), 확장 라이브러리(준비물 52), 이미지 자산(준비물 57), 이미지 자산(준비물 55)
+- lines3d-flights (원본 gl/lines3d-flights.js) 3D 항공 경로: 공간 위에 많은 이동 경로를 입체 선으로 표현합니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 76), 확장 라이브러리(준비물 52), 이미지 자산(준비물 57), 이미지 자산(준비물 60), 이미지 자산(준비물 54)
+- lines3d-flights-gl (원본 gl/lines3d-flights-gl.js) 대규모 항공 경로 GL: 많은 경로를 GPU 기반으로 표시하는 방식을 참고합니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 76), 확장 라이브러리(준비물 52)
+- lines3d-flights-on-geo3d (원본 gl/lines3d-flights-on-geo3d.js) 3D 지도 위의 항공 경로: 입체 지형과 지역 사이의 이동 경로를 함께 보여줍니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 76), 확장 라이브러리(준비물 52), 이미지 자산(준비물 54)
+- line3d-orthographic (원본 gl/line3d-orthographic.js) 직교 투영 3D 선: 입체 궤적을 원근 변화 없이 살펴보고 싶을 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52)
+- scatterGL-gps (원본 gl/scatterGL-gps.js) 대규모 GPS 위치 점: 매우 많은 위치 기록의 전체 분포를 빠르게 표시할 때 참고합니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 77), 확장 라이브러리(준비물 52)
+- linesGL-ny (원본 gl/linesGL-ny.js) 대규모 뉴욕 도로망 GL: 많은 도로 선분을 GPU 기반으로 그리는 방법을 참고합니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 39), 확장 라이브러리(준비물 52)
+- flowGL-noise (원본 gl/flowGL-noise.js) 입자 흐름 GL: 방향과 세기가 있는 흐름을 움직이는 입자로 표현할 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52), 확장 라이브러리(준비물 68)
+- graphgl-gpu-layout (원본 gl/graphgl-gpu-layout.js) GPU로 배치한 대규모 관계망: 항목과 연결이 많은 관계망의 배치를 계산할 때 참고합니다. [참고 · 심화] 준비물: 확장 라이브러리(준비물 52)
+- graphgl-large-internet (원본 gl/graphgl-large-internet.js) 대규모 인터넷 관계망: 매우 큰 연결 구조의 전체 형태를 탐색할 때 참고합니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 78), 확장 라이브러리(준비물 52)
+- graphgl-npm-dep (원본 gl/graphgl-npm-dep.js) 대규모 패키지 의존 관계망: 많은 라이브러리 패키지의 연결 구조를 GPU 기반으로 살펴봅니다. [참고 · 심화] 준비물: 외부 데이터 파일(준비물 79), 확장 라이브러리(준비물 52)
+- vc-korea-sido-map (자체 예제) 한국 시도 지도: 시도별 값을 지도 위에 색으로 칠해 지역 차이를 볼 때 사용합니다. [핵심 · 중급] 준비물: 지도 자산(준비물 80)
+
+## 준비물 안내
+
+- 준비물 1 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/obama_budget_proposal_2012.list.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 2 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data/asset/img/weather/cloudy_128.png. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 3 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data/asset/img/weather/showers_128.png. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 4 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data/asset/img/weather/sunny_128.png. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 5 (지도 자산): 지도 경계 파일이다: https://echarts.apache.org/examples/data/asset/geo/ch.geo.json. 파일을 받아 echarts.registerMap으로 등록한 뒤 그린다. 다른 지역을 그리려면 그 지역의 경계 파일로 바꾼다.
+- 준비물 6 (이미지 자산): 예제가 쓰는 이미지 파일이다: image://. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 7 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data/asset/img/hill-Kilimanjaro.png. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 8 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data/asset/img/hill-Qomolangma.png. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 9 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/life-expectancy-table.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 10 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/confidence-band.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 11 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/aqi-beijing.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 12 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://fastly.jsdelivr.net/npm/emoji-flags@1.3.0/data.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 13 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/stock-DJI.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 14 (지도 자산): 지도 경계 파일이다: https://echarts.apache.org/examples/data/asset/geo/iceland.geo.json. 파일을 받아 echarts.registerMap으로 등록한 뒤 그린다. 다른 지역을 그리려면 그 지역의 경계 파일로 바꾼다.
+- 준비물 15 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/flare.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 16 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/echarts-package-size.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 17 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/disk.tree.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 18 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/ec-option-doc-statistics-201604.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 19 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/obama_budget_proposal_2012.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 20 (확장 라이브러리): ECharts와 함께 echarts-stat 라이브러리를 불러와야 한다. HTML 파일에서는 https://cdn.jsdelivr.net/npm/echarts-stat@1/dist/ecStat.min.js 주소를 script 태그로 ECharts 다음에 불러오고, 프로젝트에 설치할 때는 npm install echarts-stat@1을 쓴다.
+- 준비물 21 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/fake-nebula.bin. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 22 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/house-price-area2.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 23 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/nutrients.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 24 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/life-expectancy.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 25 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/masterPainterColorChoice.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 26 (확장 라이브러리): ECharts와 함께 echarts-simple-transform 라이브러리를 불러와야 한다. HTML 파일에서는 https://cdn.jsdelivr.net/npm/echarts-simple-transform@1/dist/ecSimpleTransform.min.js 주소를 script 태그로 ECharts 다음에 불러오고, 프로젝트에 설치할 때는 npm install echarts-simple-transform@1을 쓴다.
+- 준비물 27 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/les-miserables.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 28 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/webkit-dep.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 29 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/npmdepgraph.min10.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 30 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/product.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 31 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/energy.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 32 (지도 자산): 지도 경계 파일이다: https://echarts.apache.org/examples/data/asset/geo/Beef_cuts_France.svg. 파일을 받아 echarts.registerMap으로 등록한 뒤 그린다. 다른 지역을 그리려면 그 지역의 경계 파일로 바꾼다.
+- 준비물 33 (지도 자산): 지도 경계 파일이다: https://echarts.apache.org/examples/data/asset/geo/Veins_Medical_Diagram_clip_art.svg. 파일을 받아 echarts.registerMap으로 등록한 뒤 그린다. 다른 지역을 그리려면 그 지역의 경계 파일로 바꾼다.
+- 준비물 34 (지도 자산): 지도 경계 파일이다: https://echarts.apache.org/examples/data/asset/geo/flight-seats.svg. 파일을 받아 echarts.registerMap으로 등록한 뒤 그린다. 다른 지역을 그리려면 그 지역의 경계 파일로 바꾼다.
+- 준비물 35 (지도 자산): 지도 경계 파일이다: https://echarts.apache.org/examples/data/asset/geo/MacOdrum-LV5-floorplan-web.svg. 파일을 받아 echarts.registerMap으로 등록한 뒤 그린다. 다른 지역을 그리려면 그 지역의 경계 파일로 바꾼다.
+- 준비물 36 (지도 자산): 지도 경계 파일이다: https://echarts.apache.org/examples/data/asset/geo/Sicily_prehellenic_topographic_map.svg. 파일을 받아 echarts.registerMap으로 등록한 뒤 그린다. 다른 지역을 그리려면 그 지역의 경계 파일로 바꾼다.
+- 준비물 37 (지도 자산): 지도 경계 파일이다: https://echarts.apache.org/examples/data/asset/geo/Map_of_Iceland.svg. 파일을 받아 echarts.registerMap으로 등록한 뒤 그린다. 다른 지역을 그리려면 그 지역의 경계 파일로 바꾼다.
+- 준비물 38 (지도 자산): 지도 경계 파일이다: https://echarts.apache.org/examples/data/asset/geo/ksia-ext-plan-min.svg. 파일을 받아 echarts.registerMap으로 등록한 뒤 그린다. 다른 지역을 그리려면 그 지역의 경계 파일로 바꾼다.
+- 준비물 39 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/links-ny/links_ny_. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 40 (지도 자산): 지도 경계 파일이다: https://echarts.apache.org/examples/data/asset/geo/USA.json. 파일을 받아 echarts.registerMap으로 등록한 뒤 그린다. 다른 지역을 그리려면 그 지역의 경계 파일로 바꾼다.
+- 준비물 41 (지도 자산): 지도 경계 파일이다: https://echarts.apache.org/examples/data/asset/geo/HK.json. 파일을 받아 echarts.registerMap으로 등록한 뒤 그린다. 다른 지역을 그리려면 그 지역의 경계 파일로 바꾼다.
+- 준비물 42 (확장 라이브러리): ECharts와 함께 d3 라이브러리를 불러와야 한다. HTML 파일에서는 https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js 주소를 script 태그로 ECharts 다음에 불러오고, 프로젝트에 설치할 때는 npm install d3@7을 쓴다. 원본 코드가 d3-array@2.8.0처럼 개별 모듈을 고정 버전으로 불러오면 그 주소를 그대로 쓴다.
+- 준비물 43 (지도 자산): 원본 코드 안에서 echarts.registerMap으로 지도를 등록한다. 등록하는 지도 자료를 함께 옮길 것.
+- 준비물 44 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/kawhi-leonard-16-17-regular.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 45 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/nba-court.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 46 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/airport-schedule.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 47 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/stack-trace.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 48 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/wind-barb-hobart.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 49 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data-gl/asset/data/winds.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 50 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data/asset/img/custom-gauge-panel.png. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 51 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/option-view.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 52 (확장 라이브러리): ECharts와 함께 echarts-gl 라이브러리를 불러와야 한다. HTML 파일에서는 https://cdn.jsdelivr.net/npm/echarts-gl@2/dist/echarts-gl.min.js 주소를 script 태그로 ECharts 다음에 불러오고, 프로젝트에 설치할 때는 npm install echarts-gl@2을 쓴다. echarts-gl 2.x는 ECharts 6을 지원한다.
+- 준비물 53 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/pisa.hdr. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 54 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/starfield.jpg. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 55 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/world.topo.bathy.200401.jpg. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 56 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/earth.jpg. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 57 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/bathymetry_bw_composite_4k.jpg. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 58 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/clouds.png. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 59 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/night.jpg. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 60 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/lake.hdr. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 61 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/moon-base.jpg. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 62 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/moon-bump.jpg. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 63 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/asset/get/s/data-1497599800643-BJbHyGWQW.jpg. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 64 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/asset/get/s/data-1497599804873-H1SHkG-mZ.jpg. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 65 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data-gl/asset/data/population.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 66 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/canyon.hdr. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 67 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/sample.jpg. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 68 (확장 라이브러리): ECharts와 함께 simplex-noise 라이브러리를 불러와야 한다. HTML 파일에서는 https://cdn.jsdelivr.net/npm/simplex-noise@2.4.0/simplex-noise.js 주소를 script 태그로 ECharts 다음에 불러오고, 프로젝트에 설치할 때는 npm install simplex-noise@2.4.0을 쓴다. 예제는 2.4.0의 사용법(new SimplexNoise())을 쓰므로 버전을 바꾸지 않는다. 최신 4.x는 사용법이 달라 예제 코드가 동작하지 않는다. 예제의 예시 데이터를 만드는 데만 쓰므로 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 69 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/bitcoin.png. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 70 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/asset/get/s/data-1494250104909-SkZtfeAyZ.jpg. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 71 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/leather/leather_height.jpg. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 72 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/leather/leather_normal.jpg. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 73 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/leather/leather_roughness.jpg. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 74 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data-gl/asset/data/buildings.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 75 (이미지 자산): 예제가 쓰는 이미지 파일이다: https://echarts.apache.org/examples/data-gl/asset/woods.jpg. 같은 주소에서 불러오거나 내 이미지로 바꾼다. 다른 곳의 이미지를 쓸 때는 사용 허락을 확인한다.
+- 준비물 76 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data-gl/asset/data/flights.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 77 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data/asset/data/gps/gps_. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 78 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data-gl/asset/data/internet.graph.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 79 (외부 데이터 파일): 예제가 불러오는 자료 파일이다: https://echarts.apache.org/examples/data-gl/asset/data/npmdep.json. 예제를 그대로 따라 할 때만 필요하고, 내 데이터로 바꿀 때는 필요 없다.
+- 준비물 80 (지도 자산): 바이브코딩 ECharts에서 한국 시도 경계 파일을 받는다. 2026년 6월 30일까지의 자료는 korea-sido-20260401.json(17개 시도), 2026년 7월 1일부터의 자료는 korea-sido-20261001.json(16개 시도)을 쓴다. 지역마다 code(시도 코드), name(정식 이름, 예: 서울특별시), shortName(짧은 이름, 예: 서울)이 있다. 지도 아래에 출처 문구를 표시한다: “본 데이터는 통계청 통계지리정보서비스(SGIS, https://sgis.kostat.go.kr)에서 공공누리 제1유형으로 개방한 행정동 경계를 가공한 것이며(가공: vuski/admdongkor, https://github.com/vuski/admdongkor), CC BY 4.0으로 배포됩니다.”

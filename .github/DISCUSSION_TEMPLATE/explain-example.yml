@@ -1,0 +1,20 @@
+title: "[예제 설명] "
+body:
+  - type: "markdown"
+    attributes:
+      value: "이해하기 어려운 예제가 있으면 예제 ID와 궁금한 점을 적어 주세요. 모인 질문은 사이트의 설명을 고칠 때 참고합니다."
+  - type: "input"
+    id: "example-id"
+    attributes:
+      label: "예제 ID"
+      description: "차트 페이지 주소에서 #/chart/ 뒤에 있는 ID입니다."
+      placeholder: "sankey-simple"
+    validations:
+      required: true
+  - type: "textarea"
+    id: "question"
+    attributes:
+      label: "궁금한 점"
+      description: "어느 부분이 어려웠는지, 이 예제로 무엇을 하고 싶었는지 적습니다."
+    validations:
+      required: true

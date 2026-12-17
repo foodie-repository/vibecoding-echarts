@@ -1,0 +1,69 @@
+{
+  "repository": "vuski/admdongkor",
+  "commit": "d5d5a821c8de6cc337d47eeca604d7af76271c9b",
+  "license": "SGIS 공공누리 제1유형, admdongkor 가공물 CC BY 4.0",
+  "attribution": "본 데이터는 통계청 통계지리정보서비스(SGIS, https://sgis.kostat.go.kr)에서 공공누리 제1유형으로 개방한 행정동 경계를 가공한 것이며(가공: vuski/admdongkor, https://github.com/vuski/admdongkor), CC BY 4.0으로 배포됩니다.",
+  "precision": 4,
+  "properties": {
+    "code": "시도 코드",
+    "name": "정식 이름",
+    "shortName": "짧은 이름"
+  },
+  "versions": [
+    {
+      "version": "20260401",
+      "file": "korea-sido-20260401.json",
+      "usedFor": "2026년 6월 30일까지의 자료 (17개 시도)",
+      "regions": 17,
+      "codes": [
+        "11",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "36",
+        "41",
+        "43",
+        "44",
+        "46",
+        "47",
+        "48",
+        "50",
+        "51",
+        "52"
+      ],
+      "source": "https://raw.githubusercontent.com/vuski/admdongkor/d5d5a821c8de6cc337d47eeca604d7af76271c9b/parquet/simplified/sido_20260401_light.parquet",
+      "sourceSha256": "b0d7466e84300da391fd350088978577859884474a785251a6645cc5ddc7566f",
+      "sha256": "d65915a77ac661d40195665dce4fa01ab45f5d540e2042b977be29ada0b6dded"
+    },
+    {
+      "version": "20261001",
+      "file": "korea-sido-20261001.json",
+      "usedFor": "2026년 7월 1일부터의 자료 (16개 시도)",
+      "regions": 16,
+      "codes": [
+        "11",
+        "12",
+        "26",
+        "27",
+        "28",
+        "30",
+        "31",
+        "36",
+        "41",
+        "43",
+        "44",
+        "47",
+        "48",
+        "50",
+        "51",
+        "52"
+      ],
+      "source": "https://raw.githubusercontent.com/vuski/admdongkor/d5d5a821c8de6cc337d47eeca604d7af76271c9b/parquet/simplified/sido_20261001_light.parquet",
+      "sourceSha256": "54f7dd2dd345946a895ae8275d5bab1f131baeeceb0ccd623d0d82fc94e6cfe0",
+      "sha256": "4079af646969bc2734a9f4d9734231fd1fab29d9e518e201a295e07f2c341cb6"
+    }
+  ]
+}

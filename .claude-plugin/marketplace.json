@@ -1,0 +1,14 @@
+{
+  "name": "vibecoding-echarts",
+  "owner": {
+    "name": "foodie-repository"
+  },
+  "description": "바이브코딩 ECharts의 스킬과 MCP 도구를 담은 플러그인 하나를 제공합니다.",
+  "plugins": [
+    {
+      "name": "vibecoding-echarts",
+      "source": "./plugins/vibecoding-echarts",
+      "description": "CSV·엑셀 자료를 점검해 맞는 차트를 추천하고, ECharts 예제 331개에서 고른 예제로 한국어 차트를 만드는 스킬과 MCP 도구입니다. 자료는 이 컴퓨터에서만 읽습니다."
+    }
+  ]
+}

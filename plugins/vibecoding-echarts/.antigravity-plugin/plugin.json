@@ -1,0 +1,27 @@
+{
+  "name": "vibecoding-echarts",
+  "displayName": "바이브코딩 ECharts",
+  "version": "0.2.0",
+  "description": "CSV·엑셀 자료를 점검해 맞는 차트를 추천하고, ECharts 예제 331개에서 고른 예제로 한국어 차트를 만드는 스킬과 MCP 도구입니다. 자료는 이 컴퓨터에서만 읽습니다.",
+  "suggestedPrompts": [
+    "이 CSV 파일을 점검하고 어떤 차트가 맞는지 추천해 줘",
+    "시도별 값을 한국 지도로 보여 주는 예제를 찾아 줘",
+    "이 엑셀 자료로 월별 추이를 보여 주는 꺾은선 차트를 만들어 줘"
+  ],
+  "author": {
+    "name": "foodie-repository"
+  },
+  "homepage": "https://foodie-repository.github.io/vibecoding-echarts/",
+  "repository": "https://github.com/foodie-repository/vibecoding-echarts",
+  "license": "(MIT AND CC-BY-NC-4.0)",
+  "keywords": [
+    "echarts",
+    "chart",
+    "csv",
+    "xlsx",
+    "data-check",
+    "korean",
+    "mcp",
+    "skill"
+  ]
+}

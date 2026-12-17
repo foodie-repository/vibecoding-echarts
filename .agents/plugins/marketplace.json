@@ -1,0 +1,17 @@
+{
+  "name": "vibecoding-echarts",
+  "plugins": [
+    {
+      "name": "vibecoding-echarts",
+      "source": {
+        "source": "local",
+        "path": "./plugins/vibecoding-echarts"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
